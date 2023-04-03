@@ -23,7 +23,28 @@ When you modify the _build project, it's preferable you run `nuke --plan` before
 
 There are 3 workflows:
 
-- DotNET Build: executes on pull request and push to master/dev. It 
+- DotNET Build: executes on pull request and push to master/dev. It compiles and test the backend code
+- JS workflow: executes on pull request and push to master/dev. It compiles and test the frontend code
+- Release: manual run. Builds & tests the whole repository, then pack + publish on Nuget the selected pkgs
+
+Each build is analyzed with sonarqube and published to its project in SonarCloud.
+
+> frontend sonar project: https://sonarcloud.io/project/overview?id=followynne_serilog-ui_assets
+> backend sonar projects: https://sonarcloud.io/summary/overall?id=followynne_serilog-ui
+
+A @Reporter Github Action runs at the end of the workflows, to collect and publish as artifacts results the test results for both analysis.
+
+### The Release workflow
+
+Release workflow must be run manually.
+
+Pack & Publish steps will prepare and nuget-publish the selected packages. These steps require either a release or a main/master branch to execute.  
+
+This workflow has got input parameters; each parameter that is set to "true" will enable the Nuget publication for the related project.
+
+When run, all prj set to true will be separately packed and then published, one by one. 
+
+With this setup, we'll be able to select on a specific (branch) commit which packages are ready for a release.
 
 ## Local usage
 
@@ -34,5 +55,3 @@ The configuration already excludes operations related to SonarCloud/Publication,
 On Local Nuke will clean the solution, restore dependencies, build frontend and backend and run all tests.
 
 ### Current execution plan
-
-# Testing
