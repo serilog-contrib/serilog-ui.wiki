@@ -1,0 +1,1 @@
+This folder will have any info related to the package development.
