@@ -29,29 +29,29 @@ There are 3 workflows:
 
 Each build is analyzed with sonarqube and published to its project in SonarCloud.
 
-> frontend sonar project: https://sonarcloud.io/project/overview?id=followynne_serilog-ui_assets
+> frontend sonar project: https://sonarcloud.io/project/overview?id=followynne_serilog-ui_assets  
 > backend sonar projects: https://sonarcloud.io/summary/overall?id=followynne_serilog-ui
 
 A @Reporter Github Action runs at the end of the workflows, to collect and publish as artifacts results the test results for both analysis.
 
-### The Release workflow
+### The **Release** workflow
 
-Release workflow must be run manually.
+Release workflow **must be run manually**.
 
-Pack & Publish steps will prepare and nuget-publish the selected packages. These steps require either a release or a main/master branch to execute.  
+Pack & Publish steps will prepare and nuget-publish the selected packages. These steps require either a _release/*_ or a _main/master_ branch to execute.  
 
-This workflow has got input parameters; each parameter that is set to "true" will enable the Nuget publication for the related project.
+This workflow exposes input parameters.  
+Each parameter that is set to "true" will enable the Nuget publication for the related project.  
+When the workflow runs, all the prj set to "true" will be separately packed and then published, one by one. 
 
-When run, all prj set to true will be separately packed and then published, one by one. 
-
-With this setup, we'll be able to select on a specific (branch) commit which packages are ready for a release.
+With this setup, we'll be able to select which packages are ready for a release on a specific (branch) commit.
 
 ## Local usage
 
 If you want to use Nuke to compile & test on local, you just need to run `nuke` from the folder root!
 
-The configuration already excludes operations related to SonarCloud/Publication, that requires the Github environment.
+The configuration already excludes any operation that requires the Github environment.
 
-On Local Nuke will clean the solution, restore dependencies, build frontend and backend and run all tests.
+On Local, Nuke will clean the solution, restore dependencies, build frontend and backend and run all tests.
 
 ### Current execution plan
