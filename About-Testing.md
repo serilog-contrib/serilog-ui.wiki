@@ -1,6 +1,6 @@
 ## .NET Serilog.UI Projects
 
-The test projects are located inside the */tests folder.
+The test projects are located inside the tests/* folder.
 
 Each Serilog.Ui project has a separate test project.
 Each project is based onto the **xUnit** test framework.
@@ -13,7 +13,7 @@ To run the tests, use Test Explorer in Visual Studio or run from the root folder
 dotnet test
 ```
 
-Please notice: to run the tests, you'll need a running Docker instance on your sistem!
+Please notice: to run the tests, you'll need a **running Docker instance** on your sistem!
 
 Integration tests (identified by traits) on MS Sql, MySql, Postgres, use Docker to spin the integration database.
 
