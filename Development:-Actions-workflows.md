@@ -53,3 +53,5 @@ The configuration already excludes any operation that requires the Github enviro
 On Local, Nuke will clean the solution, restore dependencies, build frontend and backend and run all tests.
 
 ### Current execution plan
+
+TODO
