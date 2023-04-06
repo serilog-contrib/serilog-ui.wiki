@@ -61,3 +61,7 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
     });
 }
 ```
+
+# Known Limitations
+
+> * Additional columns are not supported and only main columns can be retrieved.
