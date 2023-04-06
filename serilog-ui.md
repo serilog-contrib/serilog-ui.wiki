@@ -1,5 +1,3 @@
-# serilog-ui
-
 A simple Serilog log viewer for following sinks:
 - [Serilog.Sinks.MSSqlServer](https://github.com/serilog/serilog-sinks-mssqlserver)
 - [Serilog.Sinks.MySql](https://github.com/TeleSoftas/serilog-sinks-mariadb)
