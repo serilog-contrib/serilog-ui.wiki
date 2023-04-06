@@ -1,9 +1,8 @@
-
 ## Options
 Options can be found in the [UIOptions](src/Serilog.Ui.Web/Extensions/UiOptions.cs) class.
 `internal` properties can generally be set via extension methods, see [SerilogUiOptionBuilderExtensions](src/Serilog.Ui.Web/Extensions/SerilogUiOptionBuilderExtensions.cs)
 
-### Authorization
+## Authorization
 
 By default serilog-ui allows access to the log page only for local requests. In order to give appropriate rights for production use, you need to configure authorization. You can add your own implementations of the `IUiAuthorizationFilter` interface, whose Authorize method is used to allow or prohibit a request. The first step is to provide your own implementation:
 
@@ -37,7 +36,7 @@ public class CustomAuthorizeFilter : IUiAuthorizationFilter
 }
 ```
 
-### Log page URL
+## Log page URL
 
 The default url to view the log page is `http://<your-app>/serilog-ui`. If you want to change this url path, just configure the route prefix:
 
@@ -45,7 +44,8 @@ The default url to view the log page is `http://<your-app>/serilog-ui`. If you w
 app.UseSerilogUi(option => option.RoutePrefix = "logs");
 ```
 
-### Home url
+## Home url
+
 ![image](https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png)
 
 The home button url can be customized by setting the `HomeUrl` property.
@@ -57,7 +57,7 @@ app.UseSerilogUi(options =>
 });
 ```
 
-### Inject custom Javascript and CSS
+## Inject custom Javascript and CSS
 
 For customization of the dashboard UI, custom JS and CSS can be injected. 
 
