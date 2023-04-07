@@ -1,12 +1,18 @@
-## UI: Frontend development
+# Frontend development
 
-The serilog-ui frontend is located inside the Serilog.Ui.Web package.
+The **serilog-ui** frontend is located inside the Serilog.Ui.Web package.
 
 Under the assets/ folder you can find all the relative files. 
 
-The serilog-ui frontend is written in Typescript and built through [ParcelJS](https://parceljs.org/).  
+The serilog-ui frontend is written in Typescript and built through [ParcelJS](https://parceljs.org/).
+
+## Prerequisites
+
 ***Requirement***: Node.js > 16  
+
 Please run ```npm i``` to install all dependencies!
+
+## Grunt tasks
 
 There are two Grunt tasks you can use to build the frontend project:
 
@@ -36,6 +42,8 @@ There are two Grunt tasks you can use to build the frontend project:
 >   All fetches are mocked with MSW to serve fake data (saved in ***mocks/samples.ts***); this helps an user develop the assets without having to worry about creating actual data.  
 >   You can open either https://localhost:1234 or https://127.0.0.1:1234 to work.
 > </details>
+
+## Known issues
 
 **please notice that you'll need to accept Parcel https self-signed certificate, otherwise msw service-worker won't be able to connect.**  
 [Parcel related issue](https://github.com/parcel-bundler/parcel/issues/1746), [How to do it - example](https://www.pico.net/kb/how-do-you-get-chrome-to-accept-a-self-signed-certificate/
