@@ -1,13 +1,18 @@
 # How to install
 
-Install the _Serilog.UI_ [NuGet package](https://www.nuget.org/packages/Serilog.UI)
+Install the _Serilog.UI_ [NuGet package](https://www.nuget.org/packages/Serilog.UI):
+
 ```powershell
+# using dotnet cli
+dotnet add package Serilog.UI
+
+# using package manager:
 Install-Package Serilog.UI
 ```
 
-Then install one of the providers based upon your sink:
+Then install one of the available providers, based upon your sink:
 
-| Provider Name                    | Install                                           | Package                                                                          |
+| Provider Name | Install | Package |
 | -------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------- |
 | Serilog.UI.MsSqlServerProvider   | `Install-Package Serilog.UI.MsSqlServerProvider`  | [NuGet package](https://www.nuget.org/packages/Serilog.UI.MsSqlServerProvider)   |
 | Serilog.UI.MySqlProvider         | `Install-Package Serilog.UI.MySqlProvider`        | [NuGet package](https://www.nuget.org/packages/Serilog.UI.MySqlProvider)         |
