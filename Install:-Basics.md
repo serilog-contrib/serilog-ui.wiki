@@ -1,5 +1,7 @@
 # How to install
 
+## Nuget packages installation
+
 Install the _Serilog.UI_ [NuGet package](https://www.nuget.org/packages/Serilog.UI):
 
 ```powershell
@@ -10,27 +12,33 @@ dotnet add package Serilog.UI
 Install-Package Serilog.UI
 ```
 
-Then install one of the available providers, based upon your sink:
+Install one of the available providers, based upon your sink:
 
-| Provider Name | Install | Package |
-| -------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Serilog.UI.MsSqlServerProvider   | `Install-Package Serilog.UI.MsSqlServerProvider`  | [NuGet package](https://www.nuget.org/packages/Serilog.UI.MsSqlServerProvider)   |
-| Serilog.UI.MySqlProvider         | `Install-Package Serilog.UI.MySqlProvider`        | [NuGet package](https://www.nuget.org/packages/Serilog.UI.MySqlProvider)         |
-| Serilog.UI.PostgreSqlProvider    | `Install-Package Serilog.UI.PostgreSqlProvider`   | [NuGet package](https://www.nuget.org/packages/Serilog.UI.PostgreSqlProvider)    |
-| Serilog.UI.MongoDbProviderr      | `Install-Package Serilog.UI.MongoDbProvider`      | [NuGet package](https://www.nuget.org/packages/Serilog.UI.MongoDbProvider)       |
-| Serilog.UI.ElasticSearchProvider | `Install-Package Serilog.UI.ElasticSearcProvider` | [NuGet package](https://www.nuget.org/packages/Serilog.UI.ElasticSearchProvider) |
+| Provider Name | install: dotnet | install: pkg manager | Package |
+| --- | --- | --- | --- |
+| **Serilog.UI.MsSqlServerProvider** | `dotnet add package Serilog.UI.MsSqlServerProvider` | `Install-Package Serilog.UI.MsSqlServerProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MsSqlServerProvider) |
+| **Serilog.UI.MySqlProvider** | `dotnet add package Serilog.UI.MySqlProvider` | `Install-Package Serilog.UI.MySqlProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MySqlProvider) |
+| **Serilog.UI.PostgreSqlProvider** | `dotnet add package Serilog.UI.PostgreSqlProvider` | `Install-Package Serilog.UI.PostgreSqlProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.PostgreSqlProvider) |
+| Serilog.UI.MongoDbProvider | `dotnet add package Serilog.UI.MongoDbProvider` | `Install-Package Serilog.UI.MongoDbProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MongoDbProvider) |
+| Serilog.UI.ElasticSearchProvider | `dotnet add package Serilog.UI.ElasticSearchProvider` | `Install-Package Serilog.UI.ElasticSearcProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.ElasticSearchProvider) |
 
-Then, add `AddSerilogUi()` to `IServiceCollection` in `Startup.ConfigureServices` method:
+## DI registration
+
+Add `AddSerilogUi()` to `IServiceCollection` in your `Startup.ConfigureServices` method:
 
 ```csharp
 public void ConfigureServices(IServiceCollection services)
 {
     // Register the serilog UI services
-    services.AddSerilogUi(options => options.UseSqlServer("ConnectionString", "LogTableName"));
+    services.AddSerilogUi(options => 
+      // each provider exposes extension methods to configure.
+      // example with MSSqlServerProvider:
+      options.UseSqlServer("ConnectionString", "LogTableName"));
 }
 ```
 
-If you have more than one log table on the database, you add them:
+If you want to register more than one log table, you can register them:
+
 ```csharp
 public void ConfigureServices(IServiceCollection services)
 {
@@ -40,16 +48,20 @@ public void ConfigureServices(IServiceCollection services)
     );
 }
 ```
-This feature is not supported by NoSQL data providers and is limited to `MsSqlServerProvider`, `MySqlProvider` and `PostgreSqlProvider`.
 
-In the `Startup.Configure` method, enable the middleware for serving the log UI. Place a call to the `UseSerilogUi` middleware after authentication and authorization middlewares, otherwise authentication may not work for you:
+> please notice: this feature is currently **not supported by NoSQL data** providers. It's currently limited to:
+>
+> - `MsSqlServerProvider`
+> - `MySqlProvider`
+> - `PostgreSqlProvider`
+
+In the `Startup.Configure` method, enable the middleware to serve the log UI pagee. 
+Note: call to the `UseSerilogUi` middleware must be placed **_after_** any Authentication and Authorization middleware, otherwise the authentication may not work:
 
 ```csharp
 public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 {
-    .
-    .
-    .
+    (...)
 
     app.UseRouting();
     app.UseAuthentication();
@@ -57,6 +69,8 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
         
     // Enable middleware to serve log-ui (HTML, JS, CSS, etc.).
     app.UseSerilogUi();
+
+    (...)
 
     app.UseEndpoints(endpoints =>
     {
