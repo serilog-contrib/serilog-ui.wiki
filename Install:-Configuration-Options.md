@@ -1,10 +1,17 @@
-## Options
-Options can be found in the [UIOptions](src/Serilog.Ui.Web/Extensions/UiOptions.cs) class.
-`internal` properties can generally be set via extension methods, see [SerilogUiOptionBuilderExtensions](src/Serilog.Ui.Web/Extensions/SerilogUiOptionBuilderExtensions.cs)
+# Options
+Options can be found in the [UIOptions](https://github.com/serilog-contrib/serilog-ui/blob/45c02ad33cc44ef07bd57690e261e8e15201b9fd/src/Serilog.Ui.Web/Extensions/UiOptions.cs) class.
 
-## Authorization
+Any `internal` property can be set via extension methods (see [SerilogUiOptionBuilderExtensions](https://github.com/serilog-contrib/serilog-ui/blob/45c02ad33cc44ef07bd57690e261e8e15201b9fd/src/Serilog.Ui.Web/Extensions/SerilogUiOptionBuilderExtensions.cs))
 
-By default serilog-ui allows access to the log page only for local requests. In order to give appropriate rights for production use, you need to configure authorization. You can add your own implementations of the `IUiAuthorizationFilter` interface, whose Authorize method is used to allow or prohibit a request. The first step is to provide your own implementation:
+# Authorization
+
+By default, serilog-ui allows access to the log page only to local requests.
+
+To give appropriate rights for production use, you need to configure authorization.
+
+You can add your own implementations of the `IUiAuthorizationFilter` interface, whose Authorize method is used to allow or prohibit a request.
+
+The first step is to provide your own implementation:
 
 ```csharp
 public void Configure(IApplicationBuilder appBuilder)
@@ -36,19 +43,19 @@ public class CustomAuthorizeFilter : IUiAuthorizationFilter
 }
 ```
 
-## Log page URL
+# Log page URL path
 
-The default url to view the log page is `http://<your-app>/serilog-ui`. If you want to change this url path, just configure the route prefix:
+The default log page URL path is registered on: `http://<your-app>/serilog-ui`.
+
+If you want to change this path, just configure the route prefix option:
 
 ```csharp
 app.UseSerilogUi(option => option.RoutePrefix = "logs");
 ```
 
-## Home url
+# UI Home button - URL <img src="https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png" width="40" />
 
-![image](https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png)
-
-The home button url can be customized by setting the `HomeUrl` property.
+The home button URL can be customized by setting the `HomeUrl` property.
 
 ``` csharp
 app.UseSerilogUi(options =>
@@ -57,15 +64,13 @@ app.UseSerilogUi(options =>
 });
 ```
 
-## Inject custom Javascript and CSS
+# Inject custom Javascript, CSS
 
-For customization of the dashboard UI, custom JS and CSS can be injected. 
+To customize the dashboard UI, custom JS and CSS files can be injected. 
 
-CSS gets injected in the `<head>` element.
+CSS will be injected inside the `<head>` element.
 
-JS gets injected at the end of the `<body>` element by default. 
-
-To inject JS in the `<head>` element set `injectInHead` to `true`.
+JS will be injected at the end of the `<body>` element, by default. To inject it in the `<head>` element, set `injectInHead` property to `true`.
 
 ``` csharp
 app.UseSerilogUi(x =>
@@ -75,20 +80,24 @@ app.UseSerilogUi(x =>
 });
 ```
 
-Custom JS/CSS files must be served by the backend via [static file middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/static-files).
+Custom JS/CSS files must be served by the backend using the [static file middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/static-files).
 
 ``` csharp
 var builder = WebApplication.CreateBuilder(args);
-...
+
+// ...
+
 app.UseStaticFiles();
-...
+
+// ...
 ```
 
-With the default configuration static files are served under the wwwroot folder, so in the example above the file structure should be:
+With the default configuration, static files are served under the wwwroot folder. Using the example above, the file structure should be:
 
 ![image](https://user-images.githubusercontent.com/8641495/185877921-99aaf19a-3e62-4ad9-85c3-47994e7e6ba1.png)
 
-JS code can be ran when loading the file by wrapping the code in a function, and directly running that function like so:
+JS code can be run when loading the file by wrapping the code in a IIFE (Immediately Invoked Function Expression):
+
 ``` js
 (function () {
     console.log("custom.js is loaded.");
