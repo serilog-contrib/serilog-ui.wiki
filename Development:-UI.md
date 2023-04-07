@@ -46,7 +46,10 @@ There are two Grunt tasks you can use to build the frontend project:
 ## Known issues
 
 **please notice that you'll need to accept Parcel https self-signed certificate, otherwise msw service-worker won't be able to connect.**  
-[Parcel related issue](https://github.com/parcel-bundler/parcel/issues/1746), [How to do it - example](https://www.pico.net/kb/how-do-you-get-chrome-to-accept-a-self-signed-certificate/
+
+[Parcel related issue](https://github.com/parcel-bundler/parcel/issues/1746)
+
+[How to do it - example](https://www.pico.net/kb/how-do-you-get-chrome-to-accept-a-self-signed-certificate/)
 
 > <details>
 >   <summary>If you see an https error (untrusted certificate) while developing with Parcel</summary>
