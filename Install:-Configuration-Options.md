@@ -3,7 +3,7 @@ Options can be found in the [UIOptions](https://github.com/serilog-contrib/seril
 
 Any `internal` property can be set via extension methods (see [SerilogUiOptionBuilderExtensions](https://github.com/serilog-contrib/serilog-ui/blob/45c02ad33cc44ef07bd57690e261e8e15201b9fd/src/Serilog.Ui.Web/Extensions/SerilogUiOptionBuilderExtensions.cs))
 
-# Authorization
+## Authorization
 
 By default, serilog-ui allows access to the log page only to local requests.
 
@@ -43,7 +43,7 @@ public class CustomAuthorizeFilter : IUiAuthorizationFilter
 }
 ```
 
-# Log page URL path
+## Log page URL path
 
 The default log page URL path is registered on: `http://<your-app>/serilog-ui`.
 
@@ -53,7 +53,7 @@ If you want to change this path, just configure the route prefix option:
 app.UseSerilogUi(option => option.RoutePrefix = "logs");
 ```
 
-# UI Home button - URL <img src="https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png" width="40" />
+## UI Home button - URL <img src="https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png" width="40" />
 
 The home button URL can be customized by setting the `HomeUrl` property.
 
@@ -64,7 +64,7 @@ app.UseSerilogUi(options =>
 });
 ```
 
-# Inject custom Javascript, CSS
+## Inject custom Javascript, CSS
 
 To customize the dashboard UI, custom JS and CSS files can be injected. 
 
