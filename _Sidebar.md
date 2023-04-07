@@ -3,7 +3,7 @@
 # **Install**
 
 - [Basics](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Basics)
-- [Available Options](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Available-Options)
+- [Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Configuration-Options)
 
 # **Contribute**
 
