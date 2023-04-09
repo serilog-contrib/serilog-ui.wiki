@@ -1,4 +1,4 @@
-# **[Home](https://github.com/serilog-contrib/serilog-ui/wiki)**
+# **[About serilog-ui](https://github.com/serilog-contrib/serilog-ui/wiki)**
 
 # **Install**
 
