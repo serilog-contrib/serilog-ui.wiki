@@ -14,13 +14,13 @@ Install-Package Serilog.UI
 
 Install one of the available providers, based upon your sink:
 
-| Provider Name | install: dotnet | install: pkg manager | Package |
-| --- | --- | --- | --- |
-| **Serilog.UI.MsSqlServerProvider** | `dotnet add package Serilog.UI.MsSqlServerProvider` | `Install-Package Serilog.UI.MsSqlServerProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MsSqlServerProvider) |
-| **Serilog.UI.MySqlProvider** | `dotnet add package Serilog.UI.MySqlProvider` | `Install-Package Serilog.UI.MySqlProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MySqlProvider) |
-| **Serilog.UI.PostgreSqlProvider** | `dotnet add package Serilog.UI.PostgreSqlProvider` | `Install-Package Serilog.UI.PostgreSqlProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.PostgreSqlProvider) |
-| Serilog.UI.MongoDbProvider | `dotnet add package Serilog.UI.MongoDbProvider` | `Install-Package Serilog.UI.MongoDbProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.MongoDbProvider) |
-| Serilog.UI.ElasticSearchProvider | `dotnet add package Serilog.UI.ElasticSearchProvider` | `Install-Package Serilog.UI.ElasticSearcProvider` | [NuGet](https://www.nuget.org/packages/Serilog.UI.ElasticSearchProvider) |
+| Provider | install: dotnet | install: pkg manager |
+| --- | --- | --- |
+| **Serilog.UI.MsSqlServerProvider** [[NuGet](https://www.nuget.org/packages/Serilog.UI.MsSqlServerProvider)] | `dotnet add package Serilog.UI.MsSqlServerProvider` | `Install-Package Serilog.UI.MsSqlServerProvider` |
+| **Serilog.UI.MySqlProvider** [[NuGet](https://www.nuget.org/packages/Serilog.UI.MySqlProvider)] | `dotnet add package Serilog.UI.MySqlProvider` | `Install-Package Serilog.UI.MySqlProvider` |
+| **Serilog.UI.PostgreSqlProvider** [[NuGet](https://www.nuget.org/packages/Serilog.UI.PostgreSqlProvider)] | `dotnet add package Serilog.UI.PostgreSqlProvider` | `Install-Package Serilog.UI.PostgreSqlProvider` |
+| **Serilog.UI.MongoDbProvider** [[NuGet](https://www.nuget.org/packages/Serilog.UI.MongoDbProvider)] | `dotnet add package Serilog.UI.MongoDbProvider` | `Install-Package Serilog.UI.MongoDbProvider` |
+| **Serilog.UI.ElasticSearchProvider** [[NuGet](https://www.nuget.org/packages/Serilog.UI.ElasticSearchProvider)] | `dotnet add package Serilog.UI.ElasticSearchProvider` | `Install-Package Serilog.UI.ElasticSearcProvider` |
 
 ## DI registration
 
