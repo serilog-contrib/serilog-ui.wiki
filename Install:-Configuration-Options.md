@@ -14,9 +14,9 @@ You can add your own implementations of the `IUiAuthorizationFilter` interface, 
 The first step is to provide your own implementation:
 
 ```csharp
-public void Configure(IApplicationBuilder appBuilder)
+public void Configure(IApplicationBuilder app)
 {
-    appBuilder.UseSerilogUi(options =>
+    app.UseSerilogUi(options =>
     {
         options.Authorization.AuthenticationType = AuthenticationType.Jwt;
         options.Authorization.Filters = new[]
