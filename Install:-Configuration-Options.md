@@ -5,7 +5,7 @@ Any `internal` property can be set via extension methods (see [SerilogUiOptionBu
 
 ## Authorization
 
-By default, serilog-ui allows access to the log page only to local requests.
+By default, serilog-ui allows access to the log page only for local requests.
 
 To give appropriate rights for production use, you need to configure authorization.
 
@@ -46,11 +46,10 @@ public class CustomAuthorizeFilter : IUiAuthorizationFilter
 ## Log page URL path
 
 The default log page URL path is registered on: `http://<your-app>/serilog-ui`.
-
-If you want to change this path, just configure the route prefix option:
+If you want to change this path, configure the route prefix option:
 
 ```csharp
-app.UseSerilogUi(option => option.RoutePrefix = "logs");
+app.UseSerilogUi(option => option.RoutePrefix = "log-dashboard"); //http://<your-app>/log-dashboard
 ```
 
 ## UI Home button - URL <img src="https://user-images.githubusercontent.com/8641495/185874822-1d4b6f52-864c-4ffb-9064-6fc5ee9a079c.png" width="40" />
@@ -73,10 +72,10 @@ CSS will be injected inside the `<head>` element.
 JS will be injected at the end of the `<body>` element, by default. To inject it in the `<head>` element, set `injectInHead` property to `true`.
 
 ``` csharp
-app.UseSerilogUi(x =>
+app.UseSerilogUi(options =>
 {
-    x.InjectJavascript(path: "/js/serilog-ui/custom.js", injectInHead: false, type: "text/javascript");
-    x.InjectStylesheet(path: "/css/serilog-ui/custom.css", media: "screen");
+    options.InjectJavascript(path: "/js/serilog-ui/custom.js", injectInHead: false, type: "text/javascript");
+    options.InjectStylesheet(path: "/css/serilog-ui/custom.css", media: "screen");
 });
 ```
 
@@ -92,11 +91,11 @@ app.UseStaticFiles();
 // ...
 ```
 
-With the default configuration, static files are served under the wwwroot folder. Using the example above, the file structure should be:
+With the default configuration, static files are served under the `wwwroot` folder. Using the example above, the file structure should be:
 
 ![image](https://user-images.githubusercontent.com/8641495/185877921-99aaf19a-3e62-4ad9-85c3-47994e7e6ba1.png)
 
-JS code can be run when loading the file by wrapping the code in a IIFE (Immediately Invoked Function Expression):
+JS code can be run when loading the file by wrapping the code in an IIFE (Immediately Invoked Function Expression):
 
 ``` js
 (function () {
