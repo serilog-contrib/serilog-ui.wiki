@@ -9,7 +9,7 @@ By default, serilog-ui allows access to the log page only for local requests.
 
 To give appropriate rights for production use, you need to configure authorization.
 
-You can add your own implementations of the `IUiAuthorizationFilter` interface, whose Authorize method is used to allow or prohibit a request.
+You can add your own implementations of the `IUiAuthorizationFilter` and `IUiAsyncAuthorizationFilter` interfaces, whose Authorize method is used to allow or prohibit a request.
 
 The first step is to provide your own implementation:
 
@@ -22,6 +22,11 @@ public void Configure(IApplicationBuilder app)
         options.Authorization.Filters = new[]
         {
             new CustomAuthorizeFilter()
+        };
+        // or 
+        options.Authorization.AsyncFilters = new[]
+        {
+            new CustomAsyncAuthorizeFilter()
         };
     });
     // ...
