@@ -33,7 +33,12 @@ public void Configure(IApplicationBuilder app)
 }
 ```
 
-If you set `AuthenticationType` to `Jwt`, you can set a JWT token and an `Authorization` header will be added to the request and for `Cookie` just login into your website and no extra step is required.
+If you set `AuthenticationType` to `Jwt`, you can set a JWT token, and an `Authorization` header will be added to the request. In the UI, an `Authorize` button will be shown, and you can enter the token.
+
+![image](https://github.com/serilog-contrib/serilog-ui/assets/1659032/976ebd1b-ff2f-4a57-97fc-6a008fc8c574)
+
+
+For `Cookie` just login into your website and no extra step is required.
 
 Here is an example of how you can implement your own authentication and authorization:
 
