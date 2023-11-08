@@ -5,13 +5,42 @@ Any `internal` property can be set via extension methods (see [SerilogUiOptionBu
 
 ## Authorization
 
-By default, serilog-ui allows access to the log page only for local requests.
+By default, serilog-ui allows access to the log page only for local requests. To give appropriate rights for production use, you need to configure authorization.
 
-To give appropriate rights for production use, you need to configure authorization.
+### JWT Authentication
+If you set `AuthenticationType` to `Jwt`, you can set a JWT token, and an `Authorization` header will be added to the request. In the UI, an `Authorize` button will be shown, and you can enter the token.
+```csharp
+public void Configure(IApplicationBuilder app)
+{
+    app.UseSerilogUi(options =>
+    {
+        options.Authorization.AuthenticationType = AuthenticationType.Jwt;
+    }
+}
+```
+![image](https://github.com/serilog-contrib/serilog-ui/assets/1659032/976ebd1b-ff2f-4a57-97fc-6a008fc8c574)
 
-You can add your own implementations of the `IUiAuthorizationFilter` and `IUiAsyncAuthorizationFilter` interfaces, whose Authorize method is used to allow or prohibit a request.
+### Cookie
+For `Cookie` just log into your website and no extra step is required.
 
-The first step is to provide your own implementation:
+## Basic Authentication
+For basic authentication, you can use the `BasicAuthenticationFilter`. Here's how to configure it in your code:
+
+```csharp
+app.UseSerilogUi(options =>
+{
+    options.Authorization.Filters = new IUiAuthorizationFilter[]
+    {
+        new BasicAuthenticationFilter { User = "User", Pass = "P@ss" }
+    };
+    options.Authorization.RunAuthorizationFilterOnAppRoutes = true;
+});
+```
+
+### Custom Authorization
+You can add your implementations of the `IUiAuthorizationFilter` and `IUiAsyncAuthorizationFilter` interfaces, whose Authorize method is used to allow or prohibit a request.
+
+The first step is to provide your implementation:
 
 ```csharp
 public void Configure(IApplicationBuilder app)
@@ -33,12 +62,10 @@ public void Configure(IApplicationBuilder app)
 }
 ```
 
-If you set `AuthenticationType` to `Jwt`, you can set a JWT token, and an `Authorization` header will be added to the request. In the UI, an `Authorize` button will be shown, and you can enter the token.
-
-![image](https://github.com/serilog-contrib/serilog-ui/assets/1659032/976ebd1b-ff2f-4a57-97fc-6a008fc8c574)
 
 
-For `Cookie` just login into your website and no extra step is required.
+
+
 
 Here is an example of how you can implement your own authentication and authorization:
 
