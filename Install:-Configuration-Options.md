@@ -20,10 +20,10 @@ public void Configure(IApplicationBuilder app)
 ```
 ![image](https://github.com/serilog-contrib/serilog-ui/assets/1659032/976ebd1b-ff2f-4a57-97fc-6a008fc8c574)
 
-### Cookie
+### Cookie Authorization
 For `Cookie` just log into your website and no extra step is required.
 
-## Basic Authentication
+### Basic Authentication
 For basic authentication, you can use the `BasicAuthenticationFilter`. Here's how to configure it in your code:
 
 ```csharp
@@ -61,11 +61,6 @@ public void Configure(IApplicationBuilder app)
     // ...
 }
 ```
-
-
-
-
-
 
 Here is an example of how you can implement your own authentication and authorization:
 
