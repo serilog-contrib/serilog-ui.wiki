@@ -31,11 +31,15 @@ app.UseSerilogUi(options =>
 {
     options.Authorization.Filters = new IUiAuthorizationFilter[]
     {
-        new BasicAuthenticationFilter { User = "User", Pass = "P@ss" }
+        new BasicAuthenticationFilter { Username = "User", Password = "P@ss" }
     };
     options.Authorization.RunAuthorizationFilterOnAppRoutes = true;
 });
 ```
+
+Please notice: basic authorization is discouraged on production environment.
+
+We suggest to use another option to secure your logs page, if you aren't in a testing or development environment. 
 
 ### Custom Authorization
 You can add your implementations of the `IUiAuthorizationFilter` and `IUiAsyncAuthorizationFilter` interfaces, whose Authorize method is used to allow or prohibit a request.
