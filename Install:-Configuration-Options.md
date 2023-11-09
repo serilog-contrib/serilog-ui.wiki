@@ -31,7 +31,7 @@ app.UseSerilogUi(options =>
 {
     options.Authorization.Filters = new IUiAuthorizationFilter[]
     {
-        new BasicAuthenticationFilter { Username = "User", Password = "P@ss" }
+        new BasicAuthenticationFilter { UserName = "SomeUser", Password = "P@ssw0rd" }
     };
     options.Authorization.RunAuthorizationFilterOnAppRoutes = true;
 });
