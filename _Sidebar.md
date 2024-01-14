@@ -5,6 +5,10 @@
 - [Basics](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Basics)
 - [Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Configuration-Options)
 
+# **On Providers**
+
+- [Microsoft SQL Server](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-MSSQL)
+
 # **Contribute**
 
 - [CI/CD](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-Actions-workflows)
