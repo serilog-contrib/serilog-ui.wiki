@@ -4,7 +4,7 @@ The provider uses [Microsoft.Data.SqlClient](https://github.com/dotnet/sqlclient
 
 ## DI registration options
 
-- connectionString [required]
-- tableName [required]
-- schemaName: defaults to "dbo"
-- _[from 2.2.3]_ dateTimeCustomParsing: a delegate to customize the Dapper DateTime parse. Delegate signature is `Func<string, DateTime>`. The return value of the signature must have DateTimeKind.UTC or the package will throw InvalidOperationException.
+- `connectionString` [required]
+- `tableName` [required]
+- `schemaName` [optional] (default is `dbo`)
+- _[from 2.2.3]_ `dateTimeCustomParsing`: a delegate to customize the Dapper DateTime parse. Delegate signature is `Func<string, DateTime>`. The return value of the signature must have DateTimeKind.UTC or the package will throw InvalidOperationException.
