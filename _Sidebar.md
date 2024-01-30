@@ -8,6 +8,7 @@
 # **On Providers**
 
 - [Microsoft SQL Server](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-MSSQL)
+- [PostgreSQL](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-PostgreSQL)
 
 # **Contribute**
 
