@@ -1,12 +1,7 @@
 # **[About](https://github.com/serilog-contrib/serilog-ui/wiki)**
 
-# **Current**
+# **V2**
 
-## **Install**
-
-# **Previous versions**
-
-## **V2**
 - [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Basics)
 - [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Configuration-Options)
 - [Providers: Microsoft SQL Server](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-MSSQL)
