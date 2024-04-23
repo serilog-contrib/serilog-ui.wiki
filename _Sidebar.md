@@ -5,6 +5,8 @@
 - [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Basics)
 - [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Configuration-Options)
 - [About providers](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Providers)
+- [Develop - Frontend](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Development:-UI)
+- [Testing](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Development:-Testing)
 
 # **[Upcoming-V3]**
 
@@ -13,5 +15,3 @@
 # **Contribute**
 
 - [CI/CD](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-Actions-workflows)
-- [Develop the Frontend](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-UI)
-- [Testing](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-Testing)
