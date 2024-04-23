@@ -2,10 +2,9 @@
 
 # **V2**
 
-- [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Basics)
-- [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/Install:-Configuration-Options)
-- [Providers: Microsoft SQL Server](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-MSSQL)
-- [Providers: PostgreSQL](https://github.com/serilog-contrib/serilog-ui/wiki/Providers:-PostgreSQL)
+- [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Basics)
+- [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Configuration-Options)
+- [About providers](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Providers)
 
 # **[Upcoming-V3]**
 
