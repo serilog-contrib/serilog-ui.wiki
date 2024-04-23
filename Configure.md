@@ -8,6 +8,8 @@ To check providers available details, go to =>
 
 [...]
 
+## Additional Columns: how to
+
 # UseSerilogUI
 
 UIOptions [...]
