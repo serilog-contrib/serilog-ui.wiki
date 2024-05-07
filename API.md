@@ -11,7 +11,9 @@ string Name { get; }
 // Fetch the data and returns a Tuple, consisting of
 // - an IEnumerable of LogModel
 // - the total number of matches obtained with the non-paginated query.
-Task<(IEnumerable<LogModel> results, int total)> FetchDataAsync(FetchLogsQuery queryParams, CancellationToken cancellationToken = default);
+Task<(IEnumerable<LogModel> results, int total)> FetchDataAsync(
+  FetchLogsQuery queryParams,
+  CancellationToken cancellationToken = default);
 ```
 
 ### IAuth
@@ -46,7 +48,8 @@ virtual DateTime Timestamp
 virtual string Exception
 virtual string Properties
 virtual string PropertyType
-// use to set the RowNo; rowNoStart should be {FetchLogsQuery}.Count * {FetchLogsQuery}.Page
+// use to set the RowNo; 
+// rowNoStart should be {FetchLogsQuery}.Count * {FetchLogsQuery}.Page
 LogModel SetRowNo(int rowNoStart, int index)
 ```
 
