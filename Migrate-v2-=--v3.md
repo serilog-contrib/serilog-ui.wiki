@@ -28,6 +28,12 @@ services.AddSerilogUi(options =>
 
 For the complete list of providers API, please check [this page](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info#providers-configuration).
 
+## Move UseSerilogUi Action<UiOptions> configuration to fluent interface
+
+UiOptions can now be configured only with fluent interface methods.
+
+Move old configurations to fluent interface (all details [here](https://github.com/serilog-contrib/serilog-ui/wiki/Configure#b-register-middleware-in-the-net-request-pipeline)).
+
 ## Move Authorization filters to .NET DI Registration
 
 Authorization filters are now registered through Dependency Injection.
