@@ -1,4 +1,4 @@
-# Register services in the .NET DI Container
+# A. Register services in the .NET DI Container
 
 > Note: please check Samples and Tests in the repository for additional examples on all configuration options.
 
@@ -53,7 +53,7 @@ The complete list can be read at [src/Serilog.Ui.Core/Extensions/SerilogUiOption
 
 TODO
 
-# Register middleware in the .NET request pipeline
+# B. Register middleware in the .NET request pipeline
 
 ```csharp
 IApplicationBuilder UseSerilogUi(this IApplicationBuilder applicationBuilder, Action<UiOptions> options = null);
