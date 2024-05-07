@@ -17,6 +17,7 @@ Task<(IEnumerable<LogModel> results, int total)> FetchDataAsync(
 ```
 
 ### IAuth
+... to register implementation, check configuration:
 
 ### **FetchLogsQuery** class
 
