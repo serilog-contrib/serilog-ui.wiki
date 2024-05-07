@@ -38,7 +38,7 @@ Task<bool> AuthorizeAsync();
 
 ### Note: DI Registration
 
-To register any custom implementation in the .NET IServiceProvider, Serilog UI exposes a series of [extensions methods](TODO) you can use.
+To register any custom implementation in the .NET IServiceProvider, Serilog UI exposes a series of [src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs](https://github.com/serilog-contrib/serilog-ui/blob/master/src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs) you can use.
 
 ## Models
 
