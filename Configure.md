@@ -7,7 +7,7 @@
 IServiceCollection AddSerilogUi(this IServiceCollection services, Action<ISerilogUiOptionsBuilder> optionsBuilder);
 ```
 
-ISerilogUiOptionsBuilder offers a list of extension methods to register providers (check [here](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info) for all the details).
+ISerilogUiOptionsBuilder offers a list of extension methods to register providers (check [here](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info#providers-configuration) for all the details).
 
 ## Authorization
 
@@ -51,7 +51,7 @@ The complete list can be read at [src/Serilog.Ui.Core/Extensions/SerilogUiOption
 
 ## Additional Columns
 
-Additional columns configuration is described in [Providers page](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info).
+Additional columns configuration is described in [Providers page](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info#additional-columns).
 
 # B. Register middleware in the .NET request pipeline
 
