@@ -6,6 +6,7 @@
 
 ```csharp
 // namespace Serilog.Ui.MongoDbProvider.Extensions
+
 /// <summary>
 /// Action throws if ConnectionString AND CollectionName is null or whitespace.
 /// Action throws if DatabaseName is null or whitespace and it is not found in the connection string.
@@ -21,6 +22,7 @@ MongoDbOptions WithCollectionName(string collection);
 
 ```csharp
 // namespace Serilog.Ui.MsSqlServerProvider.Extensions
+
 /// <summary>
 /// Use for default columns configuration
 /// Throws if ConnectionString, TableName, Schema is null or whitespace.
@@ -46,6 +48,7 @@ T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions
 
 ```csharp
 // namespace Serilog.Ui.MySqlProvider.Extensions
+
 /* using Serilog.Sinks.MySQL */
 /// <summary>
 /// Throws if ConnectionString, TableName, Schema is null or whitespace.
@@ -81,7 +84,9 @@ T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions
  * <a href="https://github.com/b00ted/serilog-sinks-postgresql">Serilog.Sinks.Postgresql</a>
  * We suggest choosing Postgresql.Alternative.
  */
+
 // namespace Serilog.Ui.PostgreSqlProvider.Extensions
+
 /// <summary>
 /// Use for default columns configuration
 /// Throws if ConnectionString, TableName, Schema is null or whitespace.
@@ -104,6 +109,7 @@ PostgreSqlDbOptions WithSinkType(PostgreSqlSinkType sinkType);
 
 ```csharp
 // namespace Serilog.Ui.RavenDbProvider.Extensions;
+
 /// <summary>
 /// Throws if DocumentStore is null.
 /// Throws if DocumentStore.Urls is null or empty.
@@ -123,6 +129,7 @@ RavenDbOptions WithCollectionName(string collectionName); // optional, defaults 
 
 ```csharp
 // namespace Serilog.Ui.ElasticSearchProvider.Extensions
+
 /// <summary>
 /// Throws if <see cref="Endpoint"/> is null.
 /// Throws if <see cref="IndexName"/> is null or whitespace.
