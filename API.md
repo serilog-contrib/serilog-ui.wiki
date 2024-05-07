@@ -1,8 +1,8 @@
 Reference namespace: **Serilog.Ui.Core**
 
-## API
+# API
 
-### **IDataProvider**
+## **IDataProvider interface**
 
 ```csharp
 // the Provider unique name
@@ -16,8 +16,31 @@ Task<(IEnumerable<LogModel> results, int total)> FetchDataAsync(
   CancellationToken cancellationToken = default);
 ```
 
-### IAuth
-... to register implementation, check configuration:
+## Authentication
+
+### **IUiAuthorizationFilter** interface
+
+```csharp
+/// <summary>
+/// Authorizes a synchronous request.
+/// </summary>
+bool Authorize();
+```
+
+### **IUiAsyncAuthorizationFilter** interface
+
+```csharp
+/// <summary>
+/// Authorizes an asynchronous request.
+/// </summary>
+Task<bool> AuthorizeAsync();
+```
+
+### Note: DI Registration
+
+To register any custom implementation in the .NET IServiceProvider, Serilog UI exposes a series of [extensions methods](TODO) you can use.
+
+## Models
 
 ### **FetchLogsQuery** class
 
@@ -49,15 +72,18 @@ virtual DateTime Timestamp
 virtual string Exception
 virtual string Properties
 virtual string PropertyType
+
 // use to set the RowNo; 
 // rowNoStart should be {FetchLogsQuery}.Count * {FetchLogsQuery}.Page
 LogModel SetRowNo(int rowNoStart, int index)
 ```
 
-### Implement a custom authorization filter
+# Write a custom implementation
 
-### Implement a custom provider
+## Implement a custom provider
 
-### disable sort
+> to disable sort
 
-### additional columns
+> to register a provider with additional columns: 
+
+## Implement a custom authorization filter
