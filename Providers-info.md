@@ -2,22 +2,6 @@
 
 # Providers configuration
 
-## MongoDb
-
-```csharp
-// namespace Serilog.Ui.MongoDbProvider.Extensions
-
-/// <summary>
-/// Action throws if ConnectionString AND CollectionName is null or whitespace.
-/// Action throws if DatabaseName is null or whitespace and it is not found in the connection string.
-/// </summary>
-ISerilogUiOptionsBuilder UseMongoDb(this ISerilogUiOptionsBuilder optionsBuilder, Action<MongoDbOptions> setupOptions);
-
-T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
-MongoDbOptions WithDatabaseName(string databaseName); // optional, if provided in connection string
-MongoDbOptions WithCollectionName(string collection);
-```
-
 ## Microsoft SQL Server
 
 ```csharp
@@ -42,6 +26,22 @@ ISerilogUiOptionsBuilder UseSqlServer<T>(this ISerilogUiOptionsBuilder optionsBu
 T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
 T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
 T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional, defaults to **dbo**
+```
+
+## MongoDb
+
+```csharp
+// namespace Serilog.Ui.MongoDbProvider.Extensions
+
+/// <summary>
+/// Action throws if ConnectionString AND CollectionName is null or whitespace.
+/// Action throws if DatabaseName is null or whitespace and it is not found in the connection string.
+/// </summary>
+ISerilogUiOptionsBuilder UseMongoDb(this ISerilogUiOptionsBuilder optionsBuilder, Action<MongoDbOptions> setupOptions);
+
+T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
+MongoDbOptions WithDatabaseName(string databaseName); // optional, if provided in connection string
+MongoDbOptions WithCollectionName(string collection);
 ```
 
 ## MySql / MariaDb
