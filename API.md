@@ -82,8 +82,26 @@ LogModel SetRowNo(int rowNoStart, int index)
 
 ## Implement a custom provider
 
-> to disable sort
+Implement the IDataProvider interface.
 
-> to register a provider with additional columns: 
+Register the DataProvider as Scoped service implementation of IDataProvider in the .NET DI (`IServiceProvider.AddScoped<IDataProvider, CustomImplementation();`).
+
+We suggest to register it inside the AddSerilogUi extension method, which offers IServiceProvider on ISerilogUiOptionsBuilder. This solution will let you use any helper available on ISerilogUiOptionsBuilder.
+
+If you want to register a provider with additional columns (details can be found in the provider page), call the following method on ISerilogUiOptionsBuilder:
+```csharp
+/// <param name="providerKey">The IDataProvider <see cref="IDataProvider.Name"/></param>
+void RegisterColumnsInfo<T>(string providerKey) where T : LogModel;
+```
+
+If you want to disable sort by property (similar to what happens in ElasticSearch provider), call the following method on ISerilogUiOptionsBuilder:
+```csharp
+/// <param name="providerKey">The IDataProvider <see cref="IDataProvider.Name"/></param>
+void RegisterDisabledSortForProviderKey(string providerKey);
+```
 
 ## Implement a custom authorization filter
+
+Implement IUiAuthorizationFilter or/and IUiAsyncAuthorizationFilter interfaces.
+
+To provide them to the UI, either check [these ext methods](https://github.com/serilog-contrib/serilog-ui/wiki/API#note-di-registration) or manually register them in the .NET DI.
