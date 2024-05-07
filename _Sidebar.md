@@ -12,7 +12,7 @@
 
 - [Install](https://github.com/serilog-contrib/serilog-ui/wiki/Install)
 - [Configure](https://github.com/serilog-contrib/serilog-ui/wiki/Configure)
-- [Providers info](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info)
+- [Configure: Providers](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info)
 - [API](https://github.com/serilog-contrib/serilog-ui/wiki/API)
 - [Migrate v2 => v3](https://github.com/serilog-contrib/serilog-ui/wiki/Migrate-v2-=--v3)
 
