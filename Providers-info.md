@@ -44,7 +44,7 @@ T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
 T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional, defaults to **dbo**
 ```
 
-## My SQL
+## MySql / MariaDb
 
 ```csharp
 // namespace Serilog.Ui.MySqlProvider.Extensions
