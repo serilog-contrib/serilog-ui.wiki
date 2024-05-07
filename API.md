@@ -80,6 +80,10 @@ LogModel SetRowNo(int rowNoStart, int index)
 
 # Write a custom implementation
 
+## CTA!
+
+A small heads up: if you write a custom provider or filter and you wish to share it with the OS community, feel free to open either a new issue or a new PR with the details of the implementation! We're always keen to see new contributions 🛩️ 
+
 ## Implement a custom provider
 
 Implement the IDataProvider interface.
