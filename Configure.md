@@ -47,7 +47,7 @@ ISerilogUiOptionsBuilder AddScopedBasicAuthFilter<T>(this ISerilogUiOptionsBuild
 
 **To register [custom filters](https://github.com/serilog-contrib/serilog-ui/wiki/API#implement-a-custom-authorization-filter)**, we suggest the user to use the extensions methods offered by the application.
 
-The complete list can be read at [src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs](https://github.com/followynne/serilog-ui/blob/feat/react-ui-interface/src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs)
+The complete list can be read at [src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs](https://github.com/followynne/serilog-ui/blob/master/src/Serilog.Ui.Core/Extensions/SerilogUiOptionsBuilderExtensions.cs)
 
 ## Additional Columns
 
