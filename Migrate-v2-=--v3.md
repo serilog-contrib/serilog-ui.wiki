@@ -1,3 +1,9 @@
+## Namespaces migration
+
+v3 changed many namespaces to their correct repository folders structure.
+
+If you find your old methods not imported, please import correct namespaces (majority will be either under [Serilog.UI.{Provider}.Extensions] or Serilog.UI.Core.{Folder}).
+
 ## Change Providers extensions methods to use Fluent interface
 
 All available providers can be registered in Serilog UI with an Use[...] extension method, exposed on ISerilogUiOptionsBuilder.
@@ -20,8 +26,10 @@ services.AddSerilogUi(options =>
 ));
 ```
 
-For the complete list of providers API, please check [this page](TODO).
+For the complete list of providers API, please check [this page](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info#providers-configuration).
 
-Authorization filters - DI Registration
+## Move Authorization filters to .NET DI Registration
 
-Namespaces migration ->
+Authorization filters are now registered through Dependency Injection.
+
+Move the creation of filters (new Filter(...)) to using extensions methods on IServiceProvider. All nfo can be found [here](https://github.com/serilog-contrib/serilog-ui/wiki/Configure#authorization).
