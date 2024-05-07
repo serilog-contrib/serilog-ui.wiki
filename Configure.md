@@ -51,7 +51,7 @@ The complete list can be read at [src/Serilog.Ui.Core/Extensions/SerilogUiOption
 
 ## Additional Columns
 
-TODO
+Additional columns configuration is described in [Providers page](https://github.com/serilog-contrib/serilog-ui/wiki/Providers-Info).
 
 # B. Register middleware in the .NET request pipeline
 
