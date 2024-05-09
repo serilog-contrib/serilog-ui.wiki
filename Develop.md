@@ -4,4 +4,4 @@ TODO
 
 // develop FE
 
-// info on samples in codebase
+## Sample applications
