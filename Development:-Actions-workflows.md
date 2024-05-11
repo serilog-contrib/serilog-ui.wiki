@@ -52,6 +52,6 @@ The configuration already excludes any operation that requires the Github enviro
 
 On Local, Nuke will clean the solution, restore dependencies, build frontend and backend and run all tests.
 
-### Nuke Execution plan (at 04/23)
+### Nuke Execution plan (at 05/24)
 
-![execution-plan](https://user-images.githubusercontent.com/32459930/230764889-87ef15e1-744d-47f7-b8e7-633516ee3aea.png)
+![execution-plan](https://github.com/serilog-contrib/serilog-ui/assets/32459930/e400b121-0737-4352-bcc8-f67e3e29c696)
