@@ -26,12 +26,12 @@ To get static analysis and format the code, Eslint and Prettier are used.
 
 In the scripts section of src/Serilog.UI.Web/package.json you can find all build instructions; the basic instructions to run and build the app are:
 
-```shell
-yarn start // starts the Vite webserver in development mode
+```sh
+yarn start # starts the Vite webserver in development mode
 
-yarn test // launch tests
+yarn test # launch tests
 
-yarn build // runs a Typescript analysis and compiles the frontend application
+yarn build # runs a Typescript analysis and compiles the frontend application
 ```
 
 ## Sample applications
