@@ -8,3 +8,7 @@ A simple Serilog log viewer for the following sinks:
 - Serilog.Sinks.**RavenDB** ([Nuget](https://github.com/ravendb/serilog-sinks-ravendb))
 
 ![serilog-ui](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3.jpg)
+
+![serilog-ui-additional-cols](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3-additional-cols.jpg)
+
+![serilog-ui-exc](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3-exception.jpg)
