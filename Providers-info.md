@@ -146,6 +146,10 @@ ElasticSearchDbOptions WithIndex(string indexName);
 ElasticSearchDbOptions WithEndpoint(Uri endpoint);
 ```
 
+# Use a custom provider name
+
+To set a specific name for a registered provider, use the relation Provider Options `WithCustomProviderName()` method.
+
 # Additional columns
 
 They can be configured for the following providers:
