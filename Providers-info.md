@@ -146,10 +146,6 @@ ElasticSearchDbOptions WithIndex(string indexName);
 ElasticSearchDbOptions WithEndpoint(Uri endpoint);
 ```
 
-# Use a custom provider name
-
-To set a specific name for a registered provider, use the relation Provider Options `WithCustomProviderName()` method.
-
 # Additional columns
 
 They can be configured for the following providers:
@@ -189,3 +185,8 @@ To register a code-type column, add the `_Serilog.Ui.Core.AttributesCodeColumn(c
 That's it, your additional columns are configured for view in the client app!
 
 > Note: the Samples.WebApi project offers a real example on adding additional columns.
+
+
+# Use a custom provider name
+
+To set a specific name for a registered provider, use the relation Provider Options `WithCustomProviderName()` method.
