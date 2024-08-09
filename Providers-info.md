@@ -23,8 +23,8 @@ ISerilogUiOptionsBuilder UseSqlServer<T>(this ISerilogUiOptionsBuilder optionsBu
   Action<RelationalDbOptions> setupOptions,
   Func<string, DateTime>? = null) where T : SqlServerLogModel
 
-T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
-T WithCustomProviderName<T>(this T options, string customProviderName) where T : BaseDbOptions;
+T WithConnectionString<T>(this T options, string connectionString) where T : DbOptionsBase;
+T WithCustomProviderName<T>(this T options, string customProviderName) where T : DbOptionsBase;
 T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
 T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional, defaults to **dbo**
 ```
@@ -40,8 +40,8 @@ T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions
 /// </summary>
 ISerilogUiOptionsBuilder UseMongoDb(this ISerilogUiOptionsBuilder optionsBuilder, Action<MongoDbOptions> setupOptions);
 
-T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
-T WithCustomProviderName<T>(this T options, string customProviderName) where T : BaseDbOptions;
+T WithConnectionString<T>(this T options, string connectionString) where T : DbOptionsBase;
+T WithCustomProviderName<T>(this T options, string customProviderName) where T : DbOptionsBase;
 MongoDbOptions WithDatabaseName(string databaseName); // optional, if provided in connection string
 MongoDbOptions WithCollectionName(string collection);
 ```
@@ -73,8 +73,8 @@ ISerilogUiOptionsBuilder UseMariaDbServer(this ISerilogUiOptionsBuilder optionsB
 /// </summary>
 ISerilogUiOptionsBuilder UseMariaDbServer<T>(this ISerilogUiOptionsBuilder optionsBuilder, Action<RelationalDbOptions> setupOptions) where T : MySqlLogModel;
 
-T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
-T WithCustomProviderName<T>(this T options, string customProviderName) where T : BaseDbOptions;
+T WithConnectionString<T>(this T options, string connectionString) where T : DbOptionsBase;
+T WithCustomProviderName<T>(this T options, string customProviderName) where T : DbOptionsBase;
 T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
 T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional
 ```
@@ -102,8 +102,8 @@ ISerilogUiOptionsBuilder UseNpgSql(this ISerilogUiOptionsBuilder optionsBuilder,
 /// </summary>
 ISerilogUiOptionsBuilder UseNpgSql(this ISerilogUiOptionsBuilder optionsBuilder, Action<PostgreSqlDbOptions> setupOptions) where T : PostgresLogModel;
 
-T WithConnectionString<T>(this T options, string connectionString) where T : BaseDbOptions;
-T WithCustomProviderName<T>(this T options, string customProviderName) where T : BaseDbOptions;
+T WithConnectionString<T>(this T options, string connectionString) where T : DbOptionsBase;
+T WithCustomProviderName<T>(this T options, string customProviderName) where T : DbOptionsBase;
 T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
 T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional, defaults to **public**
 PostgreSqlDbOptions WithSinkType(PostgreSqlSinkType sinkType);
