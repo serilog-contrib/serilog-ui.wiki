@@ -25,8 +25,8 @@ A simple Serilog log viewer for the following sinks:
 | v3.x > | [MSSQL - PostgreSQL - ElasticSearch - MySQL, MongoDB] | 3.x > |
 | v3.x > | RavenDB | 2.x > |
 
-![serilog-ui](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3.jpg)
+![serilog-ui](https://raw.githubusercontent.com/serilog-contrib/serilog-ui/master/assets/serilog-ui-v3.jpg)
 
-![serilog-ui-additional-cols](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3-additional-cols.jpg)
+![serilog-ui-additional-cols](https://raw.githubusercontent.com/serilog-contrib/serilog-ui/master/assets/serilog-ui-v3-additional-cols.jpg)
 
-![serilog-ui-exc](https://raw.githubusercontent.com/mo-esmp/serilog-ui/master/assets/serilog-ui-v3-exception.jpg)
+![serilog-ui-exc](https://raw.githubusercontent.com/serilog-contrib/serilog-ui/master/assets/serilog-ui-v3-exception.jpg)
