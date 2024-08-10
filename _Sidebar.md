@@ -1,6 +1,6 @@
 # **[Home](https://github.com/serilog-contrib/serilog-ui/wiki)**
 
-# **Upcoming - V3**
+# **Current - V3**
 
 - [Install](https://github.com/serilog-contrib/serilog-ui/wiki/Install)
 - [Configure](https://github.com/serilog-contrib/serilog-ui/wiki/Configure)
@@ -8,7 +8,7 @@
 - [API](https://github.com/serilog-contrib/serilog-ui/wiki/API)
 - [Migrate v2 => v3](https://github.com/serilog-contrib/serilog-ui/wiki/Migrate-v2-=--v3)
 
-# **[Current] V2**
+# **V2**
 
 - [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Basics)
 - [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Configuration-Options)
