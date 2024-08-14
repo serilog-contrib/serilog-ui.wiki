@@ -90,7 +90,12 @@ UiOptions WithHomeUrl(string homeUrl);
 /// <summary>
 /// Hide the serilog-ui brand in the top-right corner of the UI.
 /// </summary>
-public UiOptions HideSerilogUiBrand();
+UiOptions HideSerilogUiBrand();
+
+/// <summary>
+/// Sets the expand dropdowns by default property to true.
+/// </summary>
+UiOptions WithExpandedDropdownsByDefault()
 
 /// <summary>
 /// Injects additional CSS stylesheets into the index.html page.
