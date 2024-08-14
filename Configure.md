@@ -116,3 +116,12 @@ InjectStylesheet(string path, string media = "screen");
 /// <param name="type">The script type - i.e. the script "type" attribute</param>
 UiOptions InjectJavascript(string path, bool injectInHead = false, string type = "text/javascript");
 ```
+
+> From **Serilog.UI v3.0.1**
+
+```
+/// <summary>
+/// Sets the expand dropdowns by default property to true.
+/// </summary>
+UiOptions WithExpandedDropdownsByDefault()
+```
