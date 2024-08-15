@@ -165,7 +165,8 @@ RavenDb sink don't expose a way to customize columns.
 
 ### - To remove default properties
 
-Currently the columns that can be removed are the Exception and the Properties fields. To remove them, override the desired property/ies in the custom LogModel and apply it/them the _`Serilog.Ui.Core.Attributes.RemovedColumn`_ attribute.
+Currently the columns that can be removed are the Exception and the Properties fields. 
+To remove them, override the desired property/ies in the custom LogModel and apply it/them the _`Serilog.Ui.Core.Attributes.RemovedColumn`_ attribute.
 
 ### - To add properties
 
@@ -180,7 +181,7 @@ To register a code-type column, add the _`Serilog.Ui.Core.AttributesCodeColumn(c
 
 ### - Register the provider using the <T> extension method...
 
-... providing as T your custom LogModel.
+... providing your custom LogModel as T.
 
 That's it, your additional columns are configured for view in the client app!
 
