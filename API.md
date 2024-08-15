@@ -93,15 +93,25 @@ Register the DataProvider as Scoped service implementation of IDataProvider in t
 We suggest to register it inside the AddSerilogUi extension method, which offers IServiceProvider on ISerilogUiOptionsBuilder. This solution will let you use any helper available on ISerilogUiOptionsBuilder.
 
 If you want to register a provider with additional columns (details can be found in the provider page), call the following method on ISerilogUiOptionsBuilder:
+
 ```csharp
 /// <param name="providerKey">The IDataProvider <see cref="IDataProvider.Name"/></param>
 void RegisterColumnsInfo<T>(string providerKey) where T : LogModel;
 ```
 
 If you want to disable sort by property (similar to what happens in ElasticSearch provider), call the following method on ISerilogUiOptionsBuilder:
+
 ```csharp
 /// <param name="providerKey">The IDataProvider <see cref="IDataProvider.Name"/></param>
 void RegisterDisabledSortForProviderKey(string providerKey);
+```
+
+> From **Serilog.UI.Core v3.1.0**
+If you want to render in the UI the Exception column as a string (similar to what happens in SQL-based providers), call the following method on ISerilogUiOptionsBuilder:
+
+```csharp
+/// <param name="providerKey">The IDataProvider <see cref="IDataProvider.Name"/>.</param>
+void RegisterExceptionAsStringForProviderKey(string providerKey);
 ```
 
 ## Implement a custom authorization filter
