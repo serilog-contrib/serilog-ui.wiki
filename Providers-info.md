@@ -176,7 +176,7 @@ Register any property on the custom LogModel. Currently, the UI offers a specifi
 - Code type (JSON, XML)
 - string (default rendering)
 
-To register a code-type column, add the `_Serilog.Ui.Core.AttributesCodeColumn(codeType: CodeType)_` attribute on the property, specifying the type of code to parse (you can choose between JSON and XML).
+To register a code-type column, add the _`Serilog.Ui.Core.AttributesCodeColumn(codeType: CodeType)`_ attribute on the property, specifying the type of code to parse (you can choose between JSON and XML).
 
 ### - Register the provider using the <T> extension method...
 
