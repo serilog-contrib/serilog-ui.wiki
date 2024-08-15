@@ -24,6 +24,8 @@ A simple Serilog log viewer for the following sinks:
 | | | |
 | v3.x > | [MSSQL - PostgreSQL - ElasticSearch - MySQL, MongoDB] | 3.x > |
 | v3.x > | RavenDB | 2.x > |
+| v3.1.x > | [MSSQL - PostgreSQL - ElasticSearch - MySQL, MongoDB] | 3.1.x > |
+| v3.1.x > | RavenDB | 2.1.x > |
 
 ![serilog-ui](https://raw.githubusercontent.com/serilog-contrib/serilog-ui/master/assets/serilog-ui-v3.jpg)
 
