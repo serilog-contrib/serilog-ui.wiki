@@ -107,6 +107,7 @@ void RegisterDisabledSortForProviderKey(string providerKey);
 ```
 
 > From **Serilog.UI.Core v3.1.0**
+
 If you want to render in the UI the Exception column as a string (similar to what happens in SQL-based providers), call the following method on ISerilogUiOptionsBuilder:
 
 ```csharp
