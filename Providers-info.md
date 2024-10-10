@@ -109,6 +109,23 @@ T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions
 PostgreSqlDbOptions WithSinkType(PostgreSqlSinkType sinkType);
 ```
 
+## SQLite
+
+```csharp
+// namespace Serilog.Ui.SqliteDataProvider.Extensions
+
+/// <summary>
+/// Throws if ConnectionString, TableName, Schema is null or whitespace.
+/// </summary>
+ISerilogUiOptionsBuilder UseSqliteServer(this ISerilogUiOptionsBuilder optionsBuilder,
+  Action<RelationalDbOptions> setupOptions);
+
+T WithConnectionString<T>(this T options, string connectionString) where T : DbOptionsBase;
+T WithCustomProviderName<T>(this T options, string customProviderName) where T : DbOptionsBase;
+T WithTable<T>(this T options, string tableName) where T : RelationalDbOptions;
+T WithSchema<T>(this T options, string schemaName) where T : RelationalDbOptions; // optional, defaults to **dbo**
+```
+
 ## RavenDB
 
 ```csharp
