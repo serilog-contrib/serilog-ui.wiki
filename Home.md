@@ -6,6 +6,7 @@ A simple Serilog log viewer for the following sinks:
 - Serilog.Sinks.**MongoDB** ([Nuget](https://github.com/serilog/serilog-sinks-mongodb))
 - Serilog.Sinks.**ElasticSearch** ([Nuget](https://github.com/serilog/serilog-sinks-elasticsearch))
 - Serilog.Sinks.**RavenDB** ([Nuget](https://github.com/ravendb/serilog-sinks-ravendb))
+- Serilog.Sinks.**SQLite** ([Nuget](https://github.com/saleem-mirza/serilog-sinks-sqlite/))
 
 # Versioning Matrix
 
@@ -26,6 +27,7 @@ A simple Serilog log viewer for the following sinks:
 | v3.x > | RavenDB | 2.x > |
 | v3.1.x > | [MSSQL - PostgreSQL - ElasticSearch - MySQL, MongoDB] | 3.1.x > |
 | v3.1.x > | RavenDB | 2.1.x > |
+| v3.1.x > | SQLite | 1.x > |
 
 ![serilog-ui](https://raw.githubusercontent.com/serilog-contrib/serilog-ui/master/assets/serilog-ui-v3.jpg)
 
