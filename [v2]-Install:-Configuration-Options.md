@@ -5,8 +5,6 @@ Any `internal` property can be set via extension methods (see [SerilogUiOptionBu
 
 ## Authorization
 
-By default, serilog-ui allows access to the log page only for local requests. To give appropriate rights for production use, you need to configure authorization.
-
 ### JWT Authentication
 If you set `AuthenticationType` to `Jwt`, you can set a JWT token, and an `Authorization` header will be added to the request. In the UI, an `Authorize` button will be shown, and you can enter the token.
 ```csharp
