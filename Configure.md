@@ -140,5 +140,5 @@ UiOptions WithExpandedDropdownsByDefault()
 /// IF the application is deployed at root level ("server.com/{my-app}") => NOT set ServerSubPath
 /// IF the application is deployed at sub-path level ("server.com/{additional-path}/{my-app}") => MUST set ServerSubPath
 /// </example>
-public UiOptions WithServerSubPath(string serverSubPath);
+UiOptions WithServerSubPath(string serverSubPath);
 ```
