@@ -125,3 +125,20 @@ UiOptions InjectJavascript(string path, bool injectInHead = false, string type =
 /// </summary>
 UiOptions WithExpandedDropdownsByDefault()
 ```
+
+> From **Serilog.UI v3.1.1**
+
+```
+/// <summary>
+/// Sets the server hosting base-path.
+/// If the application is deployed under a server sub-path, this property provides the additional sub-path to
+/// the dashboard to help the client-side routing.<br/>
+/// If provided, the final routing result will be:<br/><c>{server-base-path}/{UiOptions.ServerSubPath}/{UiOptions.RoutePrefix}</c>.
+/// </summary>
+/// <example>
+/// Server root: "server.com"
+/// IF the application is deployed at root level ("server.com/{my-app}") => NOT set ServerSubPath
+/// IF the application is deployed at sub-path level ("server.com/{additional-path}/{my-app}") => MUST set ServerSubPath
+/// </example>
+public UiOptions WithServerSubPath(string serverSubPath);
+```
