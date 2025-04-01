@@ -119,7 +119,7 @@ UiOptions InjectJavascript(string path, bool injectInHead = false, string type =
 
 > From **Serilog.UI v3.0.1**
 
-```
+```csharp
 /// <summary>
 /// Sets the expand dropdowns by default property to true.
 /// </summary>
@@ -128,7 +128,7 @@ UiOptions WithExpandedDropdownsByDefault()
 
 > From **Serilog.UI v3.1.1**
 
-```
+```csharp
 /// <summary>
 /// Sets the server hosting base-path.
 /// If the application is deployed under a server sub-path, this property provides the additional sub-path to
