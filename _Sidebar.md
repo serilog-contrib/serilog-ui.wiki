@@ -8,7 +8,12 @@
 - [API](https://github.com/serilog-contrib/serilog-ui/wiki/API)
 - [Migrate v2 => v3](https://github.com/serilog-contrib/serilog-ui/wiki/Migrate-v2-=--v3)
 
-# **V2**
+# **Contribute**
+
+- [Develop](https://github.com/serilog-contrib/serilog-ui/wiki/Develop)
+- [CI/CD](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-Actions-workflows)
+
+# **[Legacy - V2]**
 
 - [Install: Basics](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Basics)
 - [Install: Configuration](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Install:-Configuration-Options)
@@ -16,7 +21,3 @@
 - [Develop - Frontend](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Development:-UI)
 - [Testing](https://github.com/serilog-contrib/serilog-ui/wiki/[v2]-Development:-Testing)
 
-# **Contribute**
-
-- [Develop](https://github.com/serilog-contrib/serilog-ui/wiki/Develop)
-- [CI/CD](https://github.com/serilog-contrib/serilog-ui/wiki/Development:-Actions-workflows)
