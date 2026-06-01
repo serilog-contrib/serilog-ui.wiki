@@ -1,6 +1,6 @@
 # **[Home](https://github.com/serilog-contrib/serilog-ui/wiki)**
 
-# **Current - V3**
+# **Current [V4,V3] **
 
 - [Install](https://github.com/serilog-contrib/serilog-ui/wiki/Install)
 - [Configure](https://github.com/serilog-contrib/serilog-ui/wiki/Configure)
