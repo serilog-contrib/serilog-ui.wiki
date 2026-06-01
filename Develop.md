@@ -1,6 +1,6 @@
 ## Backend Development
 
-[.NET8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) sdk is required.
+[.NET10](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) sdk is required.
 
 The project is structured as it follows:
 
